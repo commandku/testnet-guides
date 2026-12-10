@@ -24,3 +24,4 @@ ANIME contract: 0x245d8392b88EC3E495fb675549C6A37401c31e9f
 Website: https://commandku.github.io/anime/
 
 Testnet tokens have no monetary value. Never share your private key or seed phrase with anyone.
+Full guide: [Deploy a Token on QMS Testnet](deploy-token-qms.md)
